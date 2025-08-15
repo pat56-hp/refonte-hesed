@@ -12,7 +12,8 @@ const montserrat = Montserrat({
 
 export const metadata = {
   title: "Hesed Organisation",
-  description: "Mon site avec Tailwind + Montserrat",
+  description:
+    "Hesed se consacre à aider les enfants défavorisés à développer un talent, à aller à l'école, à vivre dans un environnement sûr et à avoir un avenir financièrement sûr et prospère.",
 };
 
 export default function RootLayout({ children }) {

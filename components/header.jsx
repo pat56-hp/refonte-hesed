@@ -71,7 +71,7 @@ export default function Header() {
         <Image src={"/images/logo.png"} width="72" height="74" alt="logo" />
         <ul className="text-md flex gap-10">
           <li className="text-primary font-semibold">
-            <Link href="">Acceuil</Link>
+            <Link href="">Accueil</Link>
           </li>
           <li>
             <Link href="">A propos</Link>
